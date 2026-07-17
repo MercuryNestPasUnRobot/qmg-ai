@@ -9,10 +9,12 @@
 
 ## Milestone 1 — Core Domain Model
 
-- [ ] Define factions and countries
-- [ ] Define locations and adjacency
-- [ ] Define units
-- [ ] Define cards and card zones
+- [x] Define stable identifiers
+- [x] Define domain enumerations
+- [x] Define country definitions
+- [ ] Define space definitions
+- [ ] Define piece placement
+- [ ] Define card definitions
 - [ ] Define immutable game state
 
 ## Milestone 2 — Basic Rules Engine
