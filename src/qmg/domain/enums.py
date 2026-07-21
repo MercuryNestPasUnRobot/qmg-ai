@@ -51,3 +51,23 @@ class TurnStep(StringEnum):
     VICTORY = "victory"
     DISCARD = "discard"
     DRAW = "draw"
+
+
+@unique
+class AdjacencyPurpose(StringEnum):
+    """Rule context in which adjacency is being queried."""
+
+    BUILD = "build"
+    BATTLE = "battle"
+    SUPPLY = "supply"
+    PORT = "port"
+    AIR = "air"
+
+
+@unique
+class AdjacencyModifierKind(StringEnum):
+    """Whether a modifier adds or suppresses a connection."""
+
+    ADD = "add"
+    REMOVE = "remove"
+    

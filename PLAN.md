@@ -12,10 +12,14 @@
 - [x] Define stable identifiers
 - [x] Define domain enumerations
 - [x] Define country definitions
-- [ ] Define space definitions
+- [x] Define space definitions
+- [x] Define ordinary map adjacency
+- [x] Define strait descriptors
+- [x] Define adjacency modifier descriptors
 - [ ] Define piece placement
 - [ ] Define card definitions
 - [ ] Define immutable game state
+- [ ] Implement dynamic adjacency resolution
 
 ## Milestone 2 — Basic Rules Engine
 
