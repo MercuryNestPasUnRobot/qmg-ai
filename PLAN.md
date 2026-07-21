@@ -30,7 +30,7 @@
 
 ## Milestone 3 — Basic Rules Engine
 
-- [ ] Implement dynamic adjacency resolution
+- [x] Implement dynamic adjacency resolution
 - [ ] Legal action generation
 - [ ] Build Army
 - [ ] Build Navy

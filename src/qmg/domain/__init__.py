@@ -34,7 +34,10 @@ from qmg.domain.connections import (
     SpacePair,
     StraitDefinition,
 )
+
 from qmg.domain.pieces import BoardState, PiecePlacement
+
+from qmg.domain.cards import CardDefinition
 
 __all__ = (
     "BASE_COUNTRIES",
@@ -66,4 +69,5 @@ __all__ = (
     "StraitId",
     "BoardState",
     "PiecePlacement",
+    "CardDefinition",
 )
