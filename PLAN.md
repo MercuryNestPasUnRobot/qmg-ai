@@ -7,7 +7,12 @@
 - [x] Create project structure
 - [x] Configure development tools
 
-## Milestone 1 — Core Domain Model
+## Milestone 1 — Architecture Baseline
+
+- [x] Define package boundaries
+- [x] Define rules architecture
+- [x] Define card architecture
+- [x] Define AI information boundaries
 
 ## Milestone 2 — Core Domain Model
 
@@ -22,10 +27,10 @@
 - [x] Define immutable board state
 - [ ] Define card definitions
 - [ ] Define immutable game state
+
+## Milestone 3 — Basic Rules Engine
+
 - [ ] Implement dynamic adjacency resolution
-
-## Milestone 2 — Basic Rules Engine
-
 - [ ] Legal action generation
 - [ ] Build Army
 - [ ] Build Navy
@@ -34,14 +39,14 @@
 - [ ] Supply checking
 - [ ] Turn progression
 
-## Milestone 3 — Data Layer
+## Milestone 4 — Data Layer
 
 - [ ] Encode map
 - [ ] Encode base cards
 - [ ] Add schema validation
 - [ ] Add data consistency checks
 
-## Milestone 4 — Complete Playable Game
+## Milestone 5 — Complete Playable Game
 
 - [ ] Scoring
 - [ ] Responses
@@ -49,7 +54,7 @@
 - [ ] Event cards
 - [ ] End-game conditions
 
-## Milestone 5 — AI
+## Milestone 6 — AI
 
 - [ ] Random bot
 - [ ] Heuristic bot
