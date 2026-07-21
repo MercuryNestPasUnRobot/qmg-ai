@@ -9,6 +9,8 @@
 
 ## Milestone 1 — Core Domain Model
 
+## Milestone 2 — Core Domain Model
+
 - [x] Define stable identifiers
 - [x] Define domain enumerations
 - [x] Define country definitions
@@ -16,7 +18,8 @@
 - [x] Define ordinary map adjacency
 - [x] Define strait descriptors
 - [x] Define adjacency modifier descriptors
-- [ ] Define piece placement
+- [x] Define piece placement
+- [x] Define immutable board state
 - [ ] Define card definitions
 - [ ] Define immutable game state
 - [ ] Implement dynamic adjacency resolution
