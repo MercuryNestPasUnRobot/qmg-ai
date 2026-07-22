@@ -42,7 +42,6 @@ class MapDefinition:
     spaces: Mapping[SpaceId, SpaceDefinition]
     ordinary_adjacency: Mapping[SpaceId, frozenset[SpaceId]]
 
-    
     def __post_init__(self) -> None:
         """Validate and freeze the map definition."""
 
@@ -54,8 +53,7 @@ class MapDefinition:
         for space_id, definition in spaces.items():
             if definition.id != space_id:
                 raise ValueError(
-                    f"space mapping key {space_id} does not match "
-                    f"definition id {definition.id}"
+                    f"space mapping key {space_id} does not match definition id {definition.id}"
                 )
 
         adjacency: dict[SpaceId, frozenset[SpaceId]] = {
@@ -65,30 +63,24 @@ class MapDefinition:
 
         for source_id in adjacency:
             if source_id not in spaces:
-                raise ValueError(
-                    f"ordinary adjacency has unknown source space {source_id}"
-                )
+                raise ValueError(f"ordinary adjacency has unknown source space {source_id}")
 
         for space_id in spaces:
             adjacency.setdefault(space_id, frozenset())
 
         for source_id, neighbors in adjacency.items():
             if source_id in neighbors:
-                raise ValueError(
-                    f"space {source_id} cannot be adjacent to itself"
-                )
+                raise ValueError(f"space {source_id} cannot be adjacent to itself")
 
             for target_id in neighbors:
                 if target_id not in spaces:
                     raise ValueError(
-                        f"ordinary adjacency from {source_id} references "
-                        f"unknown space {target_id}"
+                        f"ordinary adjacency from {source_id} references unknown space {target_id}"
                     )
 
                 if source_id not in adjacency[target_id]:
                     raise ValueError(
-                        "ordinary adjacency must be symmetric between "
-                        f"{source_id} and {target_id}"
+                        f"ordinary adjacency must be symmetric between {source_id} and {target_id}"
                     )
 
         object.__setattr__(

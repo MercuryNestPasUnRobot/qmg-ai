@@ -6,7 +6,7 @@ from qmg.domain.enums import CardType
 from qmg.domain.ids import CardId, CountryId
 
 
-@dataclass(frozen=True,slots=True)
+@dataclass(frozen=True, slots=True)
 class CardDefinition:
     """Static properties shared by a card definition.
 
@@ -32,7 +32,7 @@ class CardDefinition:
 
         if not self.id:
             raise ValueError("card id must not be empty")
-        
+
         if not self.country_id:
             raise ValueError("card country id must not be empty")
 
@@ -44,9 +44,7 @@ class CardDefinition:
             normalized_effect_key = self.effect_key.strip()
 
             if not normalized_effect_key:
-                raise ValueError(
-                    "card effect key must not be empty when provided"
-                )
+                raise ValueError("card effect key must not be empty when provided")
 
         object.__setattr__(self, "name", normalized_name)
         object.__setattr__(self, "rules_text", normalized_rules_text)

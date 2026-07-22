@@ -82,9 +82,7 @@ class StraitDefinition:
             raise ValueError("controlling land space id must not be empty")
 
         if self.sea_spaces.contains(self.controlling_land_space_id):
-            raise ValueError(
-                "a strait controlling space must differ from its sea spaces"
-            )
+            raise ValueError("a strait controlling space must differ from its sea spaces")
 
 
 @dataclass(frozen=True, slots=True)
@@ -109,22 +107,13 @@ class AdjacencyModifier:
             raise ValueError("source card id must not be empty")
 
         if not self.purposes:
-            raise ValueError(
-                "adjacency modifier must apply to at least one purpose"
-            )
+            raise ValueError("adjacency modifier must apply to at least one purpose")
 
         if self.allowed_teams is not None and not self.allowed_teams:
-            raise ValueError(
-                "allowed teams must be non-empty or None"
-            )
+            raise ValueError("allowed teams must be non-empty or None")
 
-        if (
-            self.allowed_countries is not None
-            and not self.allowed_countries
-        ):
-            raise ValueError(
-                "allowed countries must be non-empty or None"
-            )
+        if self.allowed_countries is not None and not self.allowed_countries:
+            raise ValueError("allowed countries must be non-empty or None")
 
     def applies_to(
         self,
@@ -138,16 +127,10 @@ class AdjacencyModifier:
         if purpose not in self.purposes:
             return False
 
-        if (
-            self.allowed_teams is not None
-            and team not in self.allowed_teams
-        ):
+        if self.allowed_teams is not None and team not in self.allowed_teams:
             return False
 
-        if (
-            self.allowed_countries is not None
-            and country_id not in self.allowed_countries
-        ):
+        if self.allowed_countries is not None and country_id not in self.allowed_countries:
             return False
 
         return True

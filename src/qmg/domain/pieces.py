@@ -50,9 +50,7 @@ class BoardState:
         """Return all pieces occupying one space."""
 
         return frozenset(
-            placement
-            for placement in self.placements
-            if placement.space_id == space_id
+            placement for placement in self.placements if placement.space_id == space_id
         )
 
     def pieces_for_country(
@@ -62,9 +60,7 @@ class BoardState:
         """Return all pieces belonging to one country."""
 
         return frozenset(
-            placement
-            for placement in self.placements
-            if placement.country_id == country_id
+            placement for placement in self.placements if placement.country_id == country_id
         )
 
     def countries_at(
@@ -73,10 +69,7 @@ class BoardState:
     ) -> frozenset[CountryId]:
         """Return the countries with at least one piece in a space."""
 
-        return frozenset(
-            placement.country_id
-            for placement in self.pieces_at(space_id)
-        )
+        return frozenset(placement.country_id for placement in self.pieces_at(space_id))
 
     def has_piece(
         self,
@@ -107,10 +100,7 @@ class BoardState:
             1
             for placement in self.placements
             if placement.country_id == country_id
-            and (
-                piece_type is None
-                or placement.piece_type is piece_type
-            )
+            and (piece_type is None or placement.piece_type is piece_type)
         )
 
     def with_piece(

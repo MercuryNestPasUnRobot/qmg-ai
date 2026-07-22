@@ -70,4 +70,3 @@ class AdjacencyModifierKind(StringEnum):
 
     ADD = "add"
     REMOVE = "remove"
-    

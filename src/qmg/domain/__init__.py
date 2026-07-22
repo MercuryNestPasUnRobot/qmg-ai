@@ -1,4 +1,5 @@
 """Public domain API."""
+
 from qmg.domain.countries import (
     BASE_COUNTRIES,
     CHINA,
@@ -39,6 +40,8 @@ from qmg.domain.pieces import BoardState, PiecePlacement
 
 from qmg.domain.cards import CardDefinition
 
+from qmg.domain.state import CountryCardState, GameState
+
 __all__ = (
     "BASE_COUNTRIES",
     "CHINA",
@@ -70,4 +73,6 @@ __all__ = (
     "BoardState",
     "PiecePlacement",
     "CardDefinition",
+    "CountryCardState",
+    "GameState",
 )

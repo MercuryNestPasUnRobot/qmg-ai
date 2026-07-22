@@ -25,8 +25,8 @@
 - [x] Define adjacency modifier descriptors
 - [x] Define piece placement
 - [x] Define immutable board state
-- [ ] Define card definitions
-- [ ] Define immutable game state
+- [x] Define card definitions
+- [x] Define immutable game state
 
 ## Milestone 3 — Basic Rules Engine
 

@@ -34,16 +34,12 @@ def test_card_definition_normalizes_text_fields() -> None:
         name="  Blitzkrieg  ",
         country_id=GERMANY,
         card_type=CardType.STATUS,
-        rules_text=(
-            "  Use once per turn when you battle a land space.  "
-        ),
+        rules_text=("  Use once per turn when you battle a land space.  "),
         effect_key="  status.blitzkrieg  ",
     )
 
     assert card.name == "Blitzkrieg"
-    assert card.rules_text == (
-        "Use once per turn when you battle a land space."
-    )
+    assert card.rules_text == ("Use once per turn when you battle a land space.")
     assert card.effect_key == "status.blitzkrieg"
 
 
@@ -84,4 +80,3 @@ def test_card_definition_is_immutable() -> None:
 
     with pytest.raises(FrozenInstanceError):
         setattr(card, "name", "Changed")
-        

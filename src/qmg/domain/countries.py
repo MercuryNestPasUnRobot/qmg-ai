@@ -50,9 +50,7 @@ class CountryDefinition:
 
         for piece_type, limit in limits.items():
             if limit < 0:
-                raise ValueError(
-                    f"piece limit for {piece_type} must be non-negative"
-                )
+                raise ValueError(f"piece limit for {piece_type} must be non-negative")
 
         object.__setattr__(
             self,

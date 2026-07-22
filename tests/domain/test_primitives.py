@@ -24,7 +24,9 @@ def test_typed_ids_keep_string_runtime_representation() -> None:
     assert card_id == "ger_001"
     assert ruleset_id == "base_game"
 
-#第一个测试输出的仍然是字符串
+
+# 第一个测试输出的仍然是字符串
+
 
 def test_enums_have_stable_string_values() -> None:
     assert Team.AXIS.value == "axis"
@@ -33,7 +35,9 @@ def test_enums_have_stable_string_values() -> None:
     assert CardType.BUILD_ARMY.value == "build_army"
     assert TurnStep.PLAY.value == "play"
 
-#第二个测试枚举值稳定
+
+# 第二个测试枚举值稳定
+
 
 def test_string_enums_can_be_serialized_to_json() -> None:
     payload = {
@@ -50,7 +54,10 @@ def test_string_enums_can_be_serialized_to_json() -> None:
         "piece_type": "navy",
         "card_type": "sea_battle",
     }
-#第三个测试字符串枚举可以直接序列化成 JSON（用于检查是否将枚举的表达正确地转成了str)
+
+
+# 第三个测试字符串枚举可以直接序列化成 JSON（用于检查是否将枚举的表达正确地转成了str)
+
 
 def test_total_war_vocabulary_is_available_but_not_enabled_by_default() -> None:
     assert PieceType.AIR_FORCE.value == "air_force"
@@ -58,4 +65,5 @@ def test_total_war_vocabulary_is_available_but_not_enabled_by_default() -> None:
     assert CardType.BOLSTER.value == "bolster"
     assert TurnStep.AIR.value == "air"
 
-#第四个测试检查扩展词汇存在
+
+# 第四个测试检查扩展词汇存在
